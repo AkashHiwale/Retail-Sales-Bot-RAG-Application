@@ -1,0 +1,5 @@
+Retail Sales Bot - Assisting customers with product recommendatations and transactions.
+1. Analyze the customer's current basket and suggest related product/services.
+2. Provide the current basket as part of the prompt to the AI.
+3. As an enhancement, you can provide a list of available products and services for the 
+AI to select from in a vector DB.
